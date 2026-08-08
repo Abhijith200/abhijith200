@@ -24,7 +24,7 @@ I build responsive, user-friendly web interfaces with React, Next.js, and TypeSc
 
 ## 💼 Experience
 
-**Software Associate**, CVS Info Solutions — *May 2024 – Present*
+**Software Associate**, CVS Info Solutions — *May 2024 – Feb 2024*
 Building responsive UI with React.js and TailwindCSS, developing reusable components, and working closely with designers and backend engineers on release cycles managed through Jira.
 
 ---
